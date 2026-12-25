@@ -16,7 +16,7 @@
     },
     "devDependencies": {
         "@11ty/eleventy": "3.1.8",
-        "html-validate": "11.29.0",
+        "html-validate": "11.30.0",
         "prettier": "3.10.3",
         "sharp": "0.35.6"
     }
