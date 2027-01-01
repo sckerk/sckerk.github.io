@@ -15,7 +15,7 @@
         "serve": "node scripts/serve-site.mjs _site 8080"
     },
     "devDependencies": {
-        "@11ty/eleventy": "3.1.8",
+        "@11ty/eleventy": "3.2.0",
         "html-validate": "11.30.0",
         "prettier": "3.10.3",
         "sharp": "0.35.6"
